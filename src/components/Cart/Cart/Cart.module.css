@@ -1,0 +1,17 @@
+.cart-items {
+  max-height: 20rem;
+  overflow: auto;
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+  font-size: 1.5rem;
+  margin: 1rem 0 1.5rem 0;
+}
+
+.actions {
+  text-align: right;
+}

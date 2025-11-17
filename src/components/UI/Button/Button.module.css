@@ -1,0 +1,35 @@
+.button {
+  padding: 0.5rem 2rem;
+  cursor: pointer;
+  background-color: #8a2b06;
+  border: 1px solid #8a2b06;
+  border-radius: 25px;
+  color: #fff;
+  font: inherit;
+  font-weight: bold;
+  margin-left: 1rem;
+}
+
+.button:hover,
+.button:active {
+  background-color: #5a1a01;
+  border-color: #5a1a01;
+  color: #fff;
+}
+
+.button:disabled {
+  background-color: #ccc;
+  color: #641e03;
+  border-color: #641e03;
+}
+
+.outlined {
+  background-color: transparent;
+  border: 1px solid #8a2b06;
+  color: #8a2b06;
+}
+
+.button.outlined:hover,
+.button.outlined:active {
+  background-color: transparent;
+}
